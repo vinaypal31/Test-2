@@ -1,0 +1,7 @@
+from pydantic import BaseModel
+
+class BlogSchema(BaseModel):
+        title:str
+        content:str
+        header_image:str
+    
